@@ -1,0 +1,42 @@
+/*! argira-coop-0.1.css · Estilos de ejemplo para una web cooperante con Argira.
+ * argira-coop.js pone en <html> una clase argira-necesita-<k> por cada ajuste que la persona necesita.
+ * Esta hoja solo cubre lo que declara la web de ejemplo: <meta name="perfil-soporta" content="tg,ca,gr">
+ *   tg = texto grande · ca = alto contraste · gr = botones grandes
+ * Cada web copia esta hoja y la adapta a su diseño. No hace ninguna petición de red. */
+
+/* tg · texto grande (rem y px escalan a la vez) */
+html.argira-necesita-tg { font-size: 125%; }
+.argira-necesita-tg body { font-size: 22.5px; line-height: 1.55; }
+
+/* gr · botones y controles grandes (mínimo 48 px de alto, objetivo táctil cómodo) */
+.argira-necesita-gr button,
+.argira-necesita-gr input,
+.argira-necesita-gr select,
+.argira-necesita-gr .tarjetas a,
+.argira-necesita-gr nav a {
+  min-height: 56px;
+  font-size: 1.1em;
+}
+.argira-necesita-gr button { padding: .6rem 1.4rem; margin-top: .9rem; }
+.argira-necesita-gr .tarjetas a,
+.argira-necesita-gr nav a { display: flex; align-items: center; padding-block: .6rem; }
+.argira-necesita-gr nav { gap: .5rem 1.5rem; }
+
+/* ca · alto contraste (blanco y amarillo sobre negro) */
+.argira-necesita-ca body { background: #000; color: #fff; }
+.argira-necesita-ca header { background: #000; border-bottom: 3px solid #fff; }
+.argira-necesita-ca header h1,
+.argira-necesita-ca h2 { color: #fff; }
+.argira-necesita-ca a,
+.argira-necesita-ca nav a { color: #ff0; }
+.argira-necesita-ca section,
+.argira-necesita-ca aside { background: #000; border: 2px solid #fff; }
+.argira-necesita-ca .tarjetas a { background: #000; border: 2px solid #ff0; color: #ff0; }
+.argira-necesita-ca input,
+.argira-necesita-ca select { background: #000; color: #fff; border: 2px solid #fff; }
+.argira-necesita-ca button { background: #ff0; color: #000; border: 2px solid #ff0; }
+.argira-necesita-ca button.sec { background: #000; color: #ff0; }
+.argira-necesita-ca .aviso { background: #000; color: #fff; border: 2px solid #ff0; }
+.argira-necesita-ca .demo { background: #fff; color: #000; }
+.argira-necesita-ca footer { color: #fff; }
+.argira-necesita-ca pre { background: #000; color: #fff; border: 2px solid #fff; }

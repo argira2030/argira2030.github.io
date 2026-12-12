@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayuntamiento de Ejemplo · Sede electrónica (demostración)</title>
+<meta name="perfil-soporta" content="tg,ca,gr">
+<link rel="stylesheet" href="argira-coop-0.1.css">
+<script src="argira-coop.js" defer></script>
+<style>
+:root{--fondo:#f6f4ee;--tinta:#1d2733;--marca:#1b5e8c;--borde:#c9d3dc;--aviso:#fff3cd}
+*{box-sizing:border-box}
+body{margin:0;font:18px/1.5 system-ui,Segoe UI,Arial,sans-serif;background:var(--fondo);color:var(--tinta)}
+.demo{background:#222;color:#fff;text-align:center;padding:.4rem 1rem;font-size:.9rem}
+header{background:var(--marca);color:#fff;padding:1rem 1.5rem}
+header h1{margin:0;font-size:1.6rem}
+nav{display:flex;gap:1.25rem;flex-wrap:wrap;margin-top:.5rem}
+nav a{color:#fff}
+main{max-width:62rem;margin:0 auto;padding:1.25rem;display:grid;grid-template-columns:2fr 1fr;gap:1.25rem}
+@media(max-width:760px){main{grid-template-columns:1fr}}
+section,aside{background:#fff;border:1px solid var(--borde);border-radius:10px;padding:1rem 1.25rem}
+h2{margin:.1rem 0 .6rem;font-size:1.25rem}
+.tarjetas{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:.75rem}
+.tarjetas a{display:block;border:1px solid var(--borde);border-radius:8px;padding:.7rem;text-decoration:none;color:var(--marca);font-weight:600;background:#f0f6fa}
+label{display:block;margin:.6rem 0 .2rem;font-weight:600}
+input,select{width:100%;font:inherit;padding:.4rem .5rem;border:1px solid #8a97a3;border-radius:6px}
+button{font:inherit;padding:.35rem .9rem;border-radius:6px;border:1px solid var(--marca);background:var(--marca);color:#fff;cursor:pointer;margin:.6rem .4rem 0 0}
+button.sec{background:#fff;color:var(--marca)}
+.aviso{background:var(--aviso);border:1px solid #e0c36a;border-radius:8px;padding:.6rem .8rem;margin-top:.7rem}
+.aviso[hidden]{display:none}
+#estado{font-weight:600}
+pre{background:#10202c;color:#e8f1f7;padding:.8rem;border-radius:8px;overflow:auto;font-size:.85rem}
+footer{max-width:62rem;margin:0 auto;padding:1rem 1.25rem 2rem;font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="demo">DEMOSTRACIÓN · Web de ejemplo que he construido para mostrar Argira. No es la web de ningún ayuntamiento real.</div>
+<header>
+  <h1>Ayuntamiento de Ejemplo</h1>
+  <p style="margin:.2rem 0 0">Sede electrónica</p>
+  <nav aria-label="Principal"><a href="#tramites">Trámites</a><a href="#cita">Cita previa</a><a href="#perfil">Mi acceso</a></nav>
+</header>
+<main>
+  <div>
+    <section id="tramites">
+      <h2>Trámites frecuentes</h2>
+      <div class="tarjetas">
+        <a href="#cita">Empadronamiento</a>
+        <a href="#cita">Pago de tasas</a>
+        <a href="#cita">Licencia de obras</a>
+      </div>
+    </section>
+    <section id="cita" style="margin-top:1.25rem">
+      <h2>Pedir cita previa</h2>
+      <label for="tr">Trámite</label>
+      <select id="tr"><option>Empadronamiento</option><option>Pago de tasas</option><option>Licencia de obras</option></select>
+      <label for="fe">Día</label>
+      <input id="fe" type="date" value="2026-12-21">
+      <label for="no">Nombre y apellidos</label>
+      <input id="no" autocomplete="name">
+      <button type="button" id="pedir">Pedir cita</button>
+      <p id="ok" class="aviso" hidden role="status">Cita solicitada (es una demostración: no se envía nada).</p>
+    </section>
+  </div>
+  <aside id="perfil" aria-labelledby="ph">
+    <h2 id="ph">Mi perfil de acceso</h2>
+    <p>Si usas IDEAKEY, pega aquí tu código y esta web se adapta a ti.</p>
+    <label for="cod">Código de IDEAKEY</label>
+    <input id="cod" placeholder="IK2-…" autocomplete="off" spellcheck="false">
+    <button type="button" id="usar">Usar este código</button>
+    <button type="button" id="olvidar" class="sec">Olvidar el perfil</button>
+    <p id="estado" role="status" aria-live="polite">Sin perfil: la web se ve como siempre.</p>
+    <p id="aviso" class="aviso" hidden role="status"></p>
+  </aside>
+</main>
+<footer>
+  <details>
+    <summary>Para quien hace webs: cómo hacer la tuya cooperante (3 líneas)</summary>
+    <pre>&lt;meta name="perfil-soporta" content="tg,ca,gr"&gt;
+&lt;link rel="stylesheet" href="argira-coop-0.1.css"&gt;
+&lt;script src="argira-coop.js" defer&gt;&lt;/script&gt;</pre>
+    <p>Declaras solo lo que tu web sabe hacer. Lo que la persona necesita y tu web no ofrece, se lo dice la propia web. Todo ocurre en el navegador: no se envía nada. Guía y prueba: <a href="https://argira.eus/amiga/">argira.eus/amiga</a>.</p>
+  </details>
+  <p>Esta página es un ejemplo para ver cómo funciona Argira: <a href="https://argira.eus/#como-funciona">Cómo funciona</a> · <a href="https://argira.eus/amiga/">Guía para webs</a> · <a href="https://argira.eus/">Volver a Estación Argira</a></p>
+</footer>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var $ = function (i) { return document.getElementById(i); };
+  var NOMBRE = { tg: 'texto grande', ca: 'alto contraste', gr: 'botones grandes', pas: 'un paso por pantalla', bar: 'barrido con un pulsador',
+    mir: 'control con la mirada', fz: 'fuente fácil', vz: 'voz', 'mano-i': 'mano izquierda' };
+  function pinta() {
+    var A = window.Argira;
+    if (!A || !A.perfil) { $('estado').textContent = 'Sin perfil: la web se ve como siempre.'; $('aviso').hidden = true; return; }
+    $('estado').textContent = 'Perfil aplicado: ' + (A.etiqueta() || 'personal') + '.';
+    var f = A.falta() || [];
+    if (f.length) {
+      $('aviso').textContent = 'Tu perfil también pide ' + f.map(function (k) { return NOMBRE[k] || k; }).join(', ') + '. Esta web todavía no lo ofrece.';
+      $('aviso').hidden = false;
+    } else { $('aviso').hidden = true; }
+  }
+  document.addEventListener('argira:perfil', pinta);
+  $('usar').addEventListener('click', function () {
+    var r = window.Argira && window.Argira.importar($('cod').value);
+    if (!r || !r.ok) { $('estado').textContent = 'Código no válido. Cópialo otra vez desde IDEAKEY.'; return; }
+    pinta();
+  });
+  $('cod').addEventListener('keydown', function (e) { if (e.key === 'Enter') $('usar').click(); });
+  $('olvidar').addEventListener('click', function () { window.Argira && window.Argira.borrar(); $('cod').value = ''; pinta(); });
+  $('pedir').addEventListener('click', function () { $('ok').hidden = false; });
+  pinta();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00.200 --> 00:03.950 line:6% align:center
+Your website, made to fit you. Personalized accessibility pilot for town halls. Argira Web Glasses.
+
+2
+00:04.000 --> 00:10.450 line:6% align:center
+A town hall website (a made-up example). Small text, small buttons, low contrast: for many people, a barrier.
+
+3
+00:10.500 --> 00:16.950 line:6% align:center
+In IDEAKEY you create your profile once and copy your code.
+
+4
+00:17.000 --> 00:22.950 line:6% align:center
+Install the extension (Chrome; Firefox, coming soon) and load your profile once, from a file or a code.
+
+5
+00:23.000 --> 00:29.950 line:6% align:center
+Case one: a friendly site. It tells you: open the extension and tick “Let this site use my settings”.
+
+6
+00:30.000 --> 00:34.950 line:6% align:center
+The extension recognises the site is friendly and hands it your profile.
+
+7
+00:35.000 --> 00:41.950 line:6% align:center
+And the site adapts by itself: large text and big buttons, in the site’s own design.
+
+8
+00:42.000 --> 00:47.950 line:6% align:center
+Case two: a site that isn’t friendly. This one is real: bilbao.eus.
+
+9
+00:48.000 --> 00:55.950 line:6% align:center
+Open the extension and keep “Use my settings on this site” ticked.
+
+10
+00:56.000 --> 01:01.950 line:6% align:center
+The extension changes the look from outside: large text and high contrast.
+
+11
+01:02.000 --> 01:07.950 line:6% align:center
+And on other sites too, like Wikipedia.
+
+12
+01:08.000 --> 01:14.950 line:6% align:center
+What the site doesn’t offer yet, it says clearly: “one step per screen”.
+
+13
+01:15.000 --> 01:25.950 line:6% align:center
+No extension, for example in Chrome on your phone? Paste your code into the friendly site and it adapts.
+
+14
+01:26.000 --> 01:31.950 line:6% align:center
+You’re in charge: pause the extension, remove sites or delete your profile whenever you want.
+
+15
+01:32.000 --> 01:37.950 line:6% align:center
+Everything happens in the browser. Nothing is sent to any server.
+
+16
+01:38.000 --> 01:44.950 line:6% align:center
+Making a friendly site takes three lines of code. Guide and test: argira.eus/amiga.

@@ -1264,6 +1264,12 @@ details:not(.gir-details)>summary{padding-block:.8rem!important;min-height:44px;
   nav.quicknav > a, nav.quicknav > button.nav-profile { justify-content: center; min-width: 0; width: 100%; white-space: normal; }
   nav.quicknav > a.nav-wide { grid-column: 1 / -1; }
   #sobre-proyecto { scroll-margin-top: 76px; }
+  .card.duo { display:flex; flex-direction:column; border-radius:22px; }
+  .duo-actions { display:flex; flex-direction:column; gap:10px; margin-top:auto; padding-top:16px; }
+  .duo-row { display:flex; gap:10px; flex-wrap:wrap; }
+  .duo-row .duo-btn { flex:1; }
+  .duo-btn { display:flex; align-items:center; justify-content:center; min-height:48px; padding:10px 16px; border-radius:999px; background:#136b3a; color:#fff; border:2px solid #136b3a; font-weight:700; text-decoration:none; text-align:center; }
+  .duo-btn.alt { background:transparent; color:inherit; border-color:currentColor; }
 </style>
 <style>
 .cv-btn{display:block;text-align:center;padding:16px;min-height:48px;border-radius:999px;background:#f5c842;color:#111 !important;border:2px solid #7a5200;font-weight:700;text-decoration:none}
@@ -1833,25 +1839,27 @@ details.section.about-details:not(.cat-details)[open]>summary{margin:0 -14px 12p
       </div>
 
 
-      <div style="display:flex;flex-direction:column">
-      <a href="https://argira.eus/argira-sonification/" class="card is-gold" style="flex:1" aria-label="Museo Sonoro. Escucha 16 pinturas convertidas en sonido. Pensado para personas ciegas." data-aria-es="Museo Sonoro. Escucha 16 pinturas convertidas en sonido. Pensado para personas ciegas." data-aria-en="Sound Museum. Listen to 16 paintings turned into sound. Designed for blind people.">
-          <span class="card-icon" aria-hidden="true">🎨</span>
-          <div class="card-title" data-es="Museo Sonoro" data-en="Sound Museum">Museo Sonoro</div>
+      <div class="card is-gold duo">
+        <span class="tier-badge tier-research" data-es="🔵 Desarrollado por Argira" data-en="🔵 Developed by Argira">🔵 Desarrollado por Argira</span>
+        <span class="card-icon" aria-hidden="true">🎨</span>
+        <div class="card-title" data-es="Museo Sonoro" data-en="Sound Museum">Museo Sonoro</div>
           <p class="card-desc" data-es="Escucha 16 pinturas convertidas en sonido. Pensado para personas ciegas." data-en="Listen to 16 paintings turned into sound. Designed for blind people.">Escucha 16 pinturas convertidas en sonido. Pensado para personas ciegas.</p>
-          <span class="card-tag" data-es="Entrar al museo →" data-en="Enter the museum →">Entrar al museo →</span>
-        </a>
-        <p style="margin:8px 4px 0;font-size:.9rem" data-es="De qué va: cómo el color de un cuadro se convierte en sonido." data-en="What it is about: how the colour of a painting becomes sound.">De qué va: cómo el color de un cuadro se convierte en sonido.</p>
-        <div style="display:flex;flex-wrap:wrap;column-gap:16px;padding:0 4px">
-          <a href="https://argira.eus/argira-sonification/paper.pdf" style="display:inline-block;padding:10px 4px;text-decoration:underline;color:inherit;font-weight:700" data-es="📄 Leer el paper (PDF, en inglés)" data-en="📄 Read the paper (PDF)">📄 Leer el paper (PDF, en inglés)</a>
-          <a href="https://argira.eus/argira-sonification/explora.html" style="display:inline-block;padding:10px 4px;text-decoration:underline;color:inherit;font-weight:700" data-es="🖼️ Póster y materiales" data-en="🖼️ Poster and materials">🖼️ Póster y materiales</a>
+        <p class="card-desc" data-es="Publicado en las actas de ICAD 2026 (Extended Abstracts, pp. 277–280)." data-en="Published in the ICAD 2026 proceedings (Extended Abstracts, pp. 277–280).">Publicado en las actas de ICAD 2026 (Extended Abstracts, pp. 277–280).</p>
+        <div class="duo-actions">
+          <a href="https://argira.eus/argira-sonification/" class="duo-btn" data-es="Entrar al museo →" data-en="Enter the museum →">Entrar al museo →</a>
+          <div class="duo-row">
+            <a href="https://doi.org/10.21785/icad2026.31.0000" class="duo-btn alt" data-es="📚 Actas (DOI)" data-en="📚 Proceedings (DOI)">📚 Actas (DOI)</a>
+            <a href="https://argira.eus/argira-sonification/paper.pdf" class="duo-btn alt" data-es="📄 Paper (PDF)" data-en="📄 Paper (PDF)">📄 Paper (PDF)</a>
+            <a href="https://argira.eus/argira-sonification/explora.html" class="duo-btn alt" data-es="🖼️ Póster" data-en="🖼️ Poster">🖼️ Póster</a>
+          </div>
         </div>
       </div>
-      <a href="https://argira.eus/alt-text/" class="card is-gold" aria-label="Argira · Alt Text Automático. Detecta las imágenes de una web y propone un texto alternativo, con su nivel de confianza. Prototipo experimental. Accesibilidad · Prototipo · DOI. Desarrollado por Argira." data-aria-es="Argira · Alt Text Automático. Detecta las imágenes de una web y propone un texto alternativo, con su nivel de confianza. Prototipo experimental. Accesibilidad · Prototipo · DOI. Desarrollado por Argira." data-aria-en="Argira · Automatic Alt Text. Finds the images on a web page and suggests alt text, with a confidence level. Experimental prototype. Accessibility · Prototype · DOI. Developed by Argira.">
+      <a href="https://argira.eus/alt-text/" class="card is-gold duo" aria-label="Argira · Alt Text Automático. Detecta las imágenes de una web y propone un texto alternativo, con su nivel de confianza. Prototipo experimental. Accesibilidad · Prototipo · DOI. Desarrollado por Argira." data-aria-es="Argira · Alt Text Automático. Detecta las imágenes de una web y propone un texto alternativo, con su nivel de confianza. Prototipo experimental. Accesibilidad · Prototipo · DOI. Desarrollado por Argira." data-aria-en="Argira · Automatic Alt Text. Finds the images on a web page and suggests alt text, with a confidence level. Experimental prototype. Accessibility · Prototype · DOI. Developed by Argira.">
         <span class="tier-badge tier-research" data-es="🔵 Desarrollado por Argira" data-en="🔵 Developed by Argira">🔵 Desarrollado por Argira</span>
         <span class="card-icon" aria-hidden="true">🖼️</span>
         <div class="card-title" data-es="Argira · Alt Text Automático" data-en="Argira · Automatic Alt Text">Argira · Alt Text Automático</div>
         <p class="card-desc" data-es="Detecta las imágenes de una web y propone un texto alternativo, con su nivel de confianza. Prototipo experimental." data-en="Finds the images on a web page and suggests alt text, with a confidence level. Experimental prototype.">Detecta las imágenes de una web y propone un texto alternativo, con su nivel de confianza. Prototipo experimental.</p>
-        <span class="card-tag" data-es="♿ Accesibilidad · Prototipo · DOI" data-en="♿ Accessibility · Prototype · DOI">♿ Accesibilidad · Prototipo · DOI</span>
+        <span class="duo-actions"><span class="duo-btn" data-es="Probar Alt Text →" data-en="Try Alt Text →">Probar Alt Text →</span></span>
       </a>
     </div>
   </div>

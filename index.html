@@ -1266,8 +1266,12 @@ details:not(.gir-details)>summary{padding-block:.8rem!important;min-height:44px;
   #sobre-proyecto { scroll-margin-top: 76px; }
   .card.duo { display:flex; flex-direction:column; border-radius:22px; }
   .duo-actions { display:flex; flex-direction:column; gap:10px; margin-top:auto; padding-top:16px; }
-  .duo-row { display:flex; gap:10px; flex-wrap:wrap; }
-  .duo-row .duo-btn { flex:1; }
+  .duo-row { display:flex; flex-direction:column; gap:8px; }
+  .duo-row .duo-btn.alt { justify-content:space-between; gap:12px; text-align:left; border-radius:14px; border:1px solid rgba(128,128,128,.35); background:rgba(128,128,128,.08); }
+  .duo-row .duo-btn.alt::after { content:"↗" / ""; font-size:1.1em; }
+  .duo-row .duo-btn.alt:hover { border-color:currentColor; background:rgba(128,128,128,.16); }
+  .duo-actions .duo-btn { border-radius:14px; }
+  .duo-actions .duo-btn:focus-visible { outline:3px solid currentColor; outline-offset:2px; }
   .duo-btn { display:flex; align-items:center; justify-content:center; min-height:48px; padding:10px 16px; border-radius:999px; background:#136b3a; color:#fff; border:2px solid #136b3a; font-weight:700; text-decoration:none; text-align:center; }
   .duo-btn.alt { background:transparent; color:inherit; border-color:currentColor; }
 </style>
@@ -1848,7 +1852,7 @@ details.section.about-details:not(.cat-details)[open]>summary{margin:0 -14px 12p
         <div class="duo-actions">
           <a href="https://argira.eus/argira-sonification/" class="duo-btn" data-es="Entrar al museo →" data-en="Enter the museum →">Entrar al museo →</a>
           <div class="duo-row">
-            <a href="https://doi.org/10.21785/icad2026.31.0000" class="duo-btn alt" data-es="📚 Actas (DOI)" data-en="📚 Proceedings (DOI)">📚 Actas (DOI)</a>
+            <a href="https://interactive-sonification.org/icad2026/proceedings/full-proceedings-icad2026.31.0000.pdf" class="duo-btn alt" data-es="📚 Actas (PDF)" data-en="📚 Proceedings (PDF)">📚 Actas (PDF)</a>
             <a href="https://argira.eus/argira-sonification/paper.pdf" class="duo-btn alt" data-es="📄 Paper (PDF)" data-en="📄 Paper (PDF)">📄 Paper (PDF)</a>
             <a href="https://argira.eus/argira-sonification/explora.html" class="duo-btn alt" data-es="🖼️ Póster" data-en="🖼️ Poster">🖼️ Póster</a>
           </div>

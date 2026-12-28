@@ -76,8 +76,8 @@ footer{max-width:62rem;margin:0 auto;padding:1rem 1.25rem 2rem;font-size:.9rem}
   </div>
   <aside id="perfil" aria-labelledby="ph">
     <h2 id="ph">Mi perfil de acceso</h2>
-    <p>Si usas IDEAKEY, pega aquí tu código y esta web se adapta a ti.</p>
-    <label for="cod">Código de IDEAKEY</label>
+    <p>Si usas Ayuda Argira, pega aquí tu código y esta web se adapta a ti.</p>
+    <label for="cod">Código de Ayuda Argira</label>
     <input id="cod" placeholder="IK2-…" autocomplete="off" spellcheck="false">
     <button type="button" id="usar">Usar este código</button>
     <button type="button" id="olvidar" class="sec">Olvidar el perfil</button>
@@ -116,7 +116,7 @@ document.addEventListener('DOMContentLoaded', function () {
   document.addEventListener('argira:perfil', pinta);
   $('usar').addEventListener('click', function () {
     var r = window.Argira && window.Argira.importar($('cod').value);
-    if (!r || !r.ok) { $('estado').textContent = 'Código no válido. Cópialo otra vez desde IDEAKEY.'; return; }
+    if (!r || !r.ok) { $('estado').textContent = 'Código no válido. Cópialo otra vez desde Ayuda Argira.'; return; }
     pinta();
   });
   $('cod').addEventListener('keydown', function (e) { if (e.key === 'Enter') $('usar').click(); });

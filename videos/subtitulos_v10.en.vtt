@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00.200 --> 00:07.850 line:6% align:center
+Your website, made to fit you. Personalized accessibility pilot for town halls and other websites.
+
+2
+00:08.100 --> 00:15.893 line:6% align:center
+Example site: small text, small buttons and low contrast. For many people, a barrier.
+
+3
+00:16.143 --> 00:22.393 line:6% align:center
+In IDEAKEY you create your profile once and copy your code.
+
+4
+00:22.643 --> 00:30.507 line:6% align:center
+Install the extension (already on Chrome; Firefox, in review) and load your profile from a file or a code.
+
+5
+00:30.757 --> 00:38.050 line:6% align:center
+Case one: a friendly site. Open the extension and tick “Let this site use my settings”.
+
+6
+00:38.300 --> 00:43.379 line:6% align:center
+The extension recognises the site is friendly and hands it your profile.
+
+7
+00:43.629 --> 00:50.379 line:6% align:center
+And the site adapts by itself: large text and big buttons, in the site’s own design.
+
+8
+00:50.629 --> 00:56.379 line:6% align:center
+Case two: a site that isn’t friendly. This one is real: bilbao.eus.
+
+9
+00:56.629 --> 01:04.379 line:6% align:center
+Open the extension and keep “Use my settings on this site” ticked.
+
+10
+01:04.629 --> 01:10.564 line:6% align:center
+The extension changes the look from outside: large text and high contrast.
+
+11
+01:10.814 --> 01:16.564 line:6% align:center
+And on other sites too, like Wikipedia.
+
+12
+01:16.814 --> 01:23.564 line:6% align:center
+What the site doesn’t offer yet, it says clearly: “one step per screen”.
+
+13
+01:23.814 --> 01:34.564 line:6% align:center
+No extension, for example in Chrome on your phone? Paste your code into the friendly site and it adapts.
+
+14
+01:34.814 --> 01:41.036 line:6% align:center
+You’re in charge: pause the extension, remove sites or delete your profile whenever you want.
+
+15
+01:41.286 --> 01:47.036 line:6% align:center
+Everything happens in the browser. Nothing is sent to any server.
+
+16
+01:47.286 --> 01:54.076 line:6% align:center
+Making a friendly site takes three lines of code.
